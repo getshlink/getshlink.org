@@ -1,4 +1,4 @@
-FROM node:26.14-alpine
+FROM node:26.15-alpine
 MAINTAINER Alejandro Celaya <alejandro@alejandrocelaya.com>
 
 # Install tini and update npm
