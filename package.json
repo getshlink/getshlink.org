@@ -59,6 +59,6 @@
     "oxlint-tsgolint": "^7.0.2009",
     "purgecss": "^9.1.0",
     "sass": "^1.109.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
